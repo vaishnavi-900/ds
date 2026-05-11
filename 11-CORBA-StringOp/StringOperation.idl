@@ -1,0 +1,13 @@
+module StringApp
+{
+    interface StringOperation
+    {
+        string reverseString(in string str);
+
+        string reverseBothStrings(in string str1,in string str2);
+
+        string concatenateStrings(in string str1,in string str2);
+
+        boolean checkEqual(in string str1,in string str2);
+    };
+};

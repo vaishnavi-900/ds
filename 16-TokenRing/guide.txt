@@ -1,0 +1,6 @@
+Commands To Execute Assignment-5:
+
+	javac TokenRing.java
+	java TokenRing
+
+

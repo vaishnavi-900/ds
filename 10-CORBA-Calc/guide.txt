@@ -1,0 +1,19 @@
+Terminal 1:
+idlj -fall Calculator.idl
+javac *.java
+orbd -ORBInitialPort 1050 -ORBInitialHost localhost
+
+Terminal 2:
+java CalculatorServer -ORBInitialPort 1050 -ORBInitialHost localhost
+
+Terminal 3:
+java CalculatorClient -ORBInitialPort 1050 -ORBInitialHost localhost
+
+
+/*
+IDL means:
+
+Interface Definition Language
+This file defines:
+Which methods client can call remotely
+*/

@@ -1,0 +1,18 @@
+Verify proper indentation (IMP)
+
+Open Terminal 1:
+	python3 server.py
+	
+Open Terminal 2:
+	python3 client.py
+
+
+Master requests time
+        ↓
+Slaves send their times
+        ↓
+Master calculates average
+        ↓
+Master sends adjustment
+        ↓
+All clocks synchronized

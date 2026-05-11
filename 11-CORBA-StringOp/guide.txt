@@ -1,0 +1,13 @@
+Terminal 1:
+idlj -fall StringOperation.idl
+javac *.java
+orbd -ORBInitialPort 1050 -ORBInitialHost localhost
+
+Terminal 2:
+java StringServer -ORBInitialPort 1050 -ORBInitialHost localhost
+
+Terminal 3:
+java StringClient -ORBInitialPort 1050 -ORBInitialHost localhost
+
+
+

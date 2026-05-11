@@ -1,0 +1,7 @@
+module NumberApp
+{
+    interface NumberOperation
+    {
+        string checkOddEven(in long num);
+    };
+};

@@ -1,0 +1,13 @@
+Terminal 1:
+idlj -fall Prime.idl
+javac *.java
+orbd -ORBInitialPort 1050 -ORBInitialHost localhost
+
+Terminal 2:
+java PrimeServer -ORBInitialPort 1050 -ORBInitialHost localhost
+
+Terminal 3:
+java PrimeClient -ORBInitialPort 1050 -ORBInitialHost localhost
+
+
+

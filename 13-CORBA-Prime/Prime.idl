@@ -1,0 +1,7 @@
+module PrimeApp
+{
+    interface PrimeOperation
+    {
+        string checkPrime(in long num);
+    };
+};

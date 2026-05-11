@@ -1,0 +1,13 @@
+Terminal 1:
+idlj -fall NumberOperation.idl
+javac *.java
+orbd -ORBInitialPort 1050 -ORBInitialHost localhost
+
+Terminal 2:
+java NumberServer -ORBInitialPort 1050 -ORBInitialHost localhost
+
+Terminal 3:
+java NumberClient -ORBInitialPort 1050 -ORBInitialHost localhost
+
+
+

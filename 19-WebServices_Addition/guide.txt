@@ -1,0 +1,46 @@
+Guide Assignment 7:
+
+Install Netbeans 8.2
+
+open terminal:
+
+wget -c http://download.netbeans.org/netbeans/8.2/final/bundles/netbeans-8.2-linux.sh
+
+in further installation check if there is GlassFish server selected.
+java 8 , installation
+
+open terminal:
+
+sudo apt update
+sudo apt install openjdk-8-jdk
+
+Now once all softwares are available on machine. We may proceed.
+ 
+ Open NetBeans 8.2 ,
+ Open Project ( open the main folder)
+ after opening UI should look like ( on the left), 
+ 
+ DS Lab Assignment-7 Code
+ |--->Assignment-7
+ |--->CalculatorWebServiceClient
+ 
+ Next:
+ Under Projects:
+ 
+ Right click on CalculatorWebServiceClient , 
+ Click on "Clean and Build"
+ 
+ next:
+ Under Projects:
+
+ in CalculatorWebServiceClient, 
+ 
+ inside Web Pages->index.html
+ right click on index.html and Click on "Run"
+ 
+ Open localhost link in Browser,
+ 
+ there on UI, give Two numbers as input,
+ click on enter
+ 
+ the next page will give you output.

@@ -1,0 +1,39 @@
+open terminal :
+sudo apt install openmpi-bin libopenmpi-dev
+
+mpicc array.c -o array
+mpirun -np 4 ./array
+
+
+Check MPI Compiler
+mpicc --version
+- Check MPI Runtime
+mpirun --version
+- If MPI NOT Installed
+sudo apt update
+sudo apt install openmpi-bin openmpi-common libopenmpi-dev
+- verify again with version
+- create c file
+cd Desktop
+nano sum.c - Paste your MPI program code. - Ctrl + O (enter) -Ctrl + X(exit)
+- Compile MPI Program
+mpicc sum.c -o sum - You get executable file:sum
+- run program
+mpirun -np 4 ./sum
+
+
+- mpicc: command not found
+sudo apt install openmpi-bin openmpi-common libopenmpi-dev
+- mpirun has detected an attempt to run as root
+mpirun --allow-run-as-root -np 4 ./sum
+- Permission denied
+chmod +x sum
+
+1. Start MPI
+2. Rank 0 takes array input
+3. Array size sent to all processes
+4. Array divided into chunks
+5. Each process calculates local sum
+6. Worker processes send sums to rank 0
+7. Rank 0 calculates final sum
+8. MPI ends

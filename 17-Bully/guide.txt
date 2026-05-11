@@ -1,0 +1,12 @@
+open terminal:
+	javac Bully.java
+	
+	java Bully
+	
+1. Detect coordinator failure
+2. Process starts election
+3. Election messages sent to higher-ID processes
+4. Higher active process replies with ALIVE message
+5. Higher process starts new election
+6. Highest active process becomes coordinator
+7. Coordinator message sent to all processes

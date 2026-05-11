@@ -1,0 +1,4 @@
+open terminal:
+	javac Ring.java
+	java Ring
+	
